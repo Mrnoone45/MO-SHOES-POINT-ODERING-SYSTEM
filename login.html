@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MO Shoes Point - Premium Footwear</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <a href="/">
+                        <img src="assets/logos/mo-shoes-logo.png" alt="MO Shoes Point" class="logo">
+                        <span>MO Shoes Point</span>
+                    </a>
+                </div>
+                
+                <div class="nav-search">
+                    <input type="text" id="searchInput" placeholder="Search shoes...">
+                    <button id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+
+                <div class="nav-links">
+                    <a href="pages/products.html"><i class="fas fa-shoe-prints"></i> Shoes</a>
+                    <a href="pages/cart.html" id="cartNavLink">
+                        <i class="fas fa-shopping-cart"></i> Cart
+                        <span id="cartCount" class="cart-count">0</span>
+                    </a>
+                    <div id="authLinks">
+                        <a href="pages/login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="pages/register.html"><i class="fas fa-user-plus"></i> Register</a>
+                    </div>
+                    <div id="userMenu" style="display: none;">
+                        <div class="dropdown">
+                            <button class="dropbtn">
+                                <i class="fas fa-user"></i> 
+                                <span id="userName"></span>
+                                <i class="fas fa-caret-down"></i>
+                            </button>
+                            <div class="dropdown-content">
+                                <a href="pages/profile.html"><i class="fas fa-id-card"></i> Profile</a>
+                                <a href="pages/orders.html"><i class="fas fa-box"></i> My Orders</a>
+                                <a href="#" id="adminLink" style="display: none;">
+                                    <i class="fas fa-tachometer-alt"></i> Admin Dashboard
+                                </a>
+                                <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Step Up Your Style</h1>
+                <p>Discover the latest collection from top brands</p>
+                <a href="pages/products.html" class="btn btn-primary">Shop Now</a>
+            </div>
+        </section>
+
+        <section class="categories-preview">
+            <h2>Shop by Category</h2>
+            <div class="category-grid" id="categoryGrid">
+                <!-- Categories loaded via JS -->
+            </div>
+        </section>
+
+        <section class="featured-products">
+            <h2>Featured Shoes</h2>
+            <div class="product-grid" id="featuredProducts">
+                <!-- Products loaded via JS -->
+            </div>
+        </section>
+
+        <section class="brands-showcase">
+            <h2>Top Brands</h2>
+            <div class="brand-slider" id="brandSlider">
+                <!-- Brands loaded via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MO Shoes Point</h3>
+                <p>Your premier destination for quality footwear.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="pages/products.html">All Shoes</a>
+                <a href="pages/cart.html">Cart</a>
+                <a href="pages/orders.html">Orders</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +255 741 800 461</p>
+                <p><i class="fas fa-envelope"></i> chrispinjoseph52@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MO Shoes Point. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/config/api.js"></script>
+    <script src="js/utils/storage.js"></script>
+    <script src="js/utils/fetch.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
